@@ -4,6 +4,32 @@ Registro cronológico. Lo más reciente arriba.
 
 ---
 
+## 2026-12-24 · Athos DosyS · mapa del armario y vista 3D (Lovable)
+
+Sesión desde el segundo cerebro. Tres mensajes a Lovable, **27,6 créditos** (4 + 5,3 + 18,3).
+Los encargos, con su texto literal y su resultado, están en `encargos/`.
+
+- **v1, descartada** (commit de Lovable `4c632c3`): mini-mapa de franjas en la tarjeta «Dónde
+  ponerlo». Yared lo vio en pantalla: feo y sin parecido con el armario. Además leía solo las
+  vistas vigentes y perdía secciones (210 filas sin dibujar sobre 1.884).
+- **Mapa ilustrado** (`9217873`): armario entero de frente, módulos a escala, hueco propuesto
+  encendido y vista «De cerca». Lee `athos.seccion` completa, una vez por unidad. Plegado de
+  inicio, preferencia en `localStorage` (`athos.mapa.abierto`). 15 pruebas.
+- **ATHOS en 3D** (`e0bf5c9`): «Ver en 3D» en «Mis ATHOS» y en cada propuesta; huecos
+  pulsables, panel «Qué hay aquí» (código, denominación, mín, máx), buscador. `three` solo se
+  importa en `escena3d.ts`, con import dinámico.
+
+**Sin publicar y sin ver con datos reales:** Lovable probó con armarios simulados; falta
+abrirlo con sesión del piloto (EN02_1). Solo lectura: ni migraciones ni escrituras nuevas.
+
+**Dudas abiertas:** si `athos.seccion` arrastra secciones de cajones ya reconfigurados; la
+orientación de los ejes del cajón (posición 1 = frente o fondo); `armario_modulo.posicion`
+está vacío, así que el orden de los módulos es una regla fija (auxiliar, bases, neveras, resto).
+
+**Ojo:** esos tres commits viven en el repo de Lovable; no están en este remoto de GitHub.
+
+---
+
 ## 2026-10-09 · Sesión 10 · `/cambio` PRD v1.1 → v1.2 (rediseño de Gestión Kardex)
 
 Sesión desde el segundo cerebro. Clon local iba 11 commits por detrás; `git pull --ff-only`.
